@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed's Cuts | Premium Barbershop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-cut"></i>
+                <span>AHMED'S CUTS</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#booking" class="nav-cta">Book Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">PREMIUM BARBERSHOP EXPERIENCE</p>
+            <h1 class="hero-title">Where Style<br>Meets <span class="highlight">Precision</span></h1>
+            <p class="hero-desc">Expert cuts, hot towel shaves, and grooming services tailored to your style. Walk in confident, walk out sharper.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">Book Appointment</a>
+                <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">2000+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">Star Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <p class="section-subtitle">WHAT WE OFFER</p>
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card" data-service="Classic Haircut" data-price="30" data-duration="30">
+                    <div class="service-icon"><i class="fas fa-cut"></i></div>
+                    <h3>Classic Haircut</h3>
+                    <p>Precision cut tailored to your face shape and style preference. Includes consultation and styling.</p>
+                    <div class="service-meta">
+                        <span class="price">$30</span>
+                        <span class="duration"><i class="far fa-clock"></i> 30 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+                <div class="service-card" data-service="Fade & Taper" data-price="35" data-duration="40">
+                    <div class="service-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Fade & Taper</h3>
+                    <p>Skin fades, mid fades, high fades — any gradient you want, blended to perfection.</p>
+                    <div class="service-meta">
+                        <span class="price">$35</span>
+                        <span class="duration"><i class="far fa-clock"></i> 40 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+                <div class="service-card" data-service="Beard Trim & Shape" data-price="20" data-duration="20">
+                    <div class="service-icon"><i class="fas fa-user"></i></div>
+                    <h3>Beard Trim & Shape</h3>
+                    <p>Clean lines, sharp edges, and a well-groomed beard that complements your look.</p>
+                    <div class="service-meta">
+                        <span class="price">$20</span>
+                        <span class="duration"><i class="far fa-clock"></i> 20 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+                <div class="service-card" data-service="Hot Towel Shave" data-price="35" data-duration="35">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Hot Towel Shave</h3>
+                    <p>Traditional straight razor shave with hot towel treatment. The ultimate grooming luxury.</p>
+                    <div class="service-meta">
+                        <span class="price">$35</span>
+                        <span class="duration"><i class="far fa-clock"></i> 35 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+                <div class="service-card" data-service="Haircut + Beard Combo" data-price="45" data-duration="50">
+                    <div class="service-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Haircut + Beard Combo</h3>
+                    <p>Complete grooming package — haircut and beard trim together at a discounted price.</p>
+                    <div class="service-meta">
+                        <span class="price">$45</span>
+                        <span class="duration"><i class="far fa-clock"></i> 50 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+                <div class="service-card" data-service="Kids Haircut" data-price="20" data-duration="25">
+                    <div class="service-icon"><i class="fas fa-child"></i></div>
+                    <h3>Kids Haircut</h3>
+                    <p>Fun, patient, and professional cuts for the little ones. Ages 12 and under.</p>
+                    <div class="service-meta">
+                        <span class="price">$20</span>
+                        <span class="duration"><i class="far fa-clock"></i> 25 min</span>
+                    </div>
+                    <button class="btn btn-service" onclick="selectService(this)">Select</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <p class="section-subtitle">SCHEDULE YOUR VISIT</p>
+            <h2 class="section-title">Book an Appointment</h2>
+            <div class="booking-container">
+                <!-- Step Indicator -->
+                <div class="booking-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <span>Service</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <span>Date & Time</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <span>Details</span>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <!-- Step 1: Service Selection -->
+                    <div class="form-step active" id="step1">
+                        <h3>Choose Your Service</h3>
+                        <div class="service-select-grid">
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Classic Haircut - $30">
+                                <div class="option-content">
+                                    <i class="fas fa-cut"></i>
+                                    <span class="option-name">Classic Haircut</span>
+                                    <span class="option-price">$30</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Fade & Taper - $35">
+                                <div class="option-content">
+                                    <i class="fas fa-magic"></i>
+                                    <span class="option-name">Fade & Taper</span>
+                                    <span class="option-price">$35</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Beard Trim & Shape - $20">
+                                <div class="option-content">
+                                    <i class="fas fa-user"></i>
+                                    <span class="option-name">Beard Trim</span>
+                                    <span class="option-price">$20</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Hot Towel Shave - $35">
+                                <div class="option-content">
+                                    <i class="fas fa-spa"></i>
+                                    <span class="option-name">Hot Towel Shave</span>
+                                    <span class="option-price">$35</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Haircut + Beard Combo - $45">
+                                <div class="option-content">
+                                    <i class="fas fa-crown"></i>
+                                    <span class="option-name">Cut + Beard</span>
+                                    <span class="option-price">$45</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="Kids Haircut - $20">
+                                <div class="option-content">
+                                    <i class="fas fa-child"></i>
+                                    <span class="option-name">Kids Cut</span>
+                                    <span class="option-price">$20</span>
+                                </div>
+                            </label>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-next" onclick="nextStep(2)">Continue <i class="fas fa-arrow-right"></i></button>
+                    </div>
+
+                    <!-- Step 2: Date & Time -->
+                    <div class="form-step" id="step2">
+                        <h3>Pick a Date & Time</h3>
+                        <div class="datetime-grid">
+                            <div class="date-picker">
+                                <label>Select Date</label>
+                                <input type="date" id="bookingDate" name="date" required>
+                            </div>
+                            <div class="time-picker">
+                                <label>Select Time</label>
+                                <div class="time-slots" id="timeSlots">
+                                    <button type="button" class="time-slot" data-time="09:00 AM">9:00 AM</button>
+                                    <button type="button" class="time-slot" data-time="09:30 AM">9:30 AM</button>
+                                    <button type="button" class="time-slot" data-time="10:00 AM">10:00 AM</button>
+                                    <button type="button" class="time-slot" data-time="10:30 AM">10:30 AM</button>
+                                    <button type="button" class="time-slot" data-time="11:00 AM">11:00 AM</button>
+                                    <button type="button" class="time-slot" data-time="11:30 AM">11:30 AM</button>
+                                    <button type="button" class="time-slot" data-time="12:00 PM">12:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="12:30 PM">12:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="01:00 PM">1:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="01:30 PM">1:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="02:00 PM">2:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="02:30 PM">2:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="03:00 PM">3:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="03:30 PM">3:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="04:00 PM">4:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="04:30 PM">4:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="05:00 PM">5:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="05:30 PM">5:30 PM</button>
+                                    <button type="button" class="time-slot" data-time="06:00 PM">6:00 PM</button>
+                                    <button type="button" class="time-slot" data-time="06:30 PM">6:30 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-outline" onclick="prevStep(1)"><i class="fas fa-arrow-left"></i> Back</button>
+                            <button type="button" class="btn btn-primary btn-next" onclick="nextStep(3)">Continue <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Contact Details -->
+                    <div class="form-step" id="step3">
+                        <h3>Your Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@email.com" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="notes"><i class="fas fa-comment"></i> Special Requests (Optional)</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="Any specific style preferences or requests..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Booking Summary -->
+                        <div class="booking-summary" id="bookingSummary">
+                            <h4><i class="fas fa-receipt"></i> Booking Summary</h4>
+                            <div class="summary-row">
+                                <span>Service:</span>
+                                <span id="summaryService">-</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Date:</span>
+                                <span id="summaryDate">-</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Time:</span>
+                                <span id="summaryTime">-</span>
+                            </div>
+                        </div>
+
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-outline" onclick="prevStep(2)"><i class="fas fa-arrow-left"></i> Back</button>
+                            <button type="submit" class="btn btn-primary btn-book"><i class="fas fa-calendar-check"></i> Confirm Booking</button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Confirmation -->
+                <div class="booking-confirmation" id="bookingConfirmation" style="display:none;">
+                    <div class="confirm-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Booking Confirmed!</h3>
+                    <p>You'll receive a confirmation email shortly. See you at Ahmed's Cuts!</p>
+                    <div id="confirmDetails"></div>
+                    <button class="btn btn-primary" onclick="resetBooking()">Book Another</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <p class="section-subtitle">OUR WORK</p>
+            <h2 class="section-title">Style Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+                        <i class="fas fa-cut"></i>
+                        <span>Classic Fade</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0f3460, #1a1a2e);">
+                        <i class="fas fa-magic"></i>
+                        <span>Skin Fade</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #16213e, #0f3460);">
+                        <i class="fas fa-user"></i>
+                        <span>Beard Design</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a1a2e, #0f3460);">
+                        <i class="fas fa-crown"></i>
+                        <span>Textured Crop</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0f3460, #16213e);">
+                        <i class="fas fa-star"></i>
+                        <span>Line Up</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #16213e, #1a1a2e);">
+                        <i class="fas fa-spa"></i>
+                        <span>Hot Towel Shave</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <p class="section-subtitle">WHAT CLIENTS SAY</p>
+            <h2 class="section-title">Client Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Best barber in town, hands down. Ahmed takes his time and the fade is always perfect. Been coming here for 2 years."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">MJ</div>
+                        <div>
+                            <strong>Marcus J.</strong>
+                            <span>Regular Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Finally found a barber who actually listens. The hot towel shave is an experience everyone needs to try. Absolutely worth it."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">DK</div>
+                        <div>
+                            <strong>David K.</strong>
+                            <span>Monthly Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Brought my son here for the first time. Ahmed was so patient with him. My kid actually enjoyed getting a haircut for once!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SR</div>
+                        <div>
+                            <strong>Sarah R.</strong>
+                            <span>New Client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="section-subtitle">GET IN TOUCH</p>
+                    <h2 class="section-title" style="text-align:left;">Visit Us</h2>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <p>123 Main Street, Suite 100<br>Rochester, NY 14607</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Hours</strong>
+                                <p>Mon - Fri: 9:00 AM - 7:00 PM<br>Saturday: 9:00 AM - 5:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>(585) 555-CUTS</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>book@ahmedscuts.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2911.3!2d-77.6088!3d43.1566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDA5JzIzLjgiTiA3N8KwMzYnMzEuNyJX!5e0!3m2!1sen!2sus!4v1" width="100%" height="100%" style="border:0;border-radius:16px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-cut"></i> AHMED'S CUTS</h3>
+                    <p>Premium barbershop experience since 2021.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#booking">Book Now</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ahmed's Cuts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Analytics Panel (hidden, accessible via keyboard shortcut) -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-overlay" onclick="toggleAdmin()"></div>
+        <div class="admin-content">
+            <div class="admin-header">
+                <h2><i class="fas fa-chart-line"></i> Visitor Analytics</h2>
+                <button onclick="toggleAdmin()" class="admin-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <i class="fas fa-eye"></i>
+                    <div class="analytics-number" id="totalVisits">0</div>
+                    <div class="analytics-label">Total Visits</div>
+                </div>
+                <div class="analytics-card">
+                    <i class="fas fa-users"></i>
+                    <div class="analytics-number" id="uniqueVisitors">0</div>
+                    <div class="analytics-label">Unique Visitors</div>
+                </div>
+                <div class="analytics-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <div class="analytics-number" id="totalBookings">0</div>
+                    <div class="analytics-label">Bookings Made</div>
+                </div>
+                <div class="analytics-card">
+                    <i class="fas fa-clock"></i>
+                    <div class="analytics-number" id="avgTime">0s</div>
+                    <div class="analytics-label">Avg. Session Time</div>
+                </div>
+            </div>
+            <div class="analytics-section">
+                <h3>Visits Over Time</h3>
+                <canvas id="visitsChart" height="200"></canvas>
+            </div>
+            <div class="analytics-section">
+                <h3>Popular Services</h3>
+                <canvas id="servicesChart" height="200"></canvas>
+            </div>
+            <div class="analytics-section">
+                <h3>Recent Bookings</h3>
+                <div class="bookings-list" id="recentBookings">
+                    <p class="no-data">No bookings yet</p>
+                </div>
+            </div>
+            <div class="analytics-section">
+                <h3>Traffic Sources</h3>
+                <div class="traffic-list" id="trafficSources"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Book Button (Mobile) -->
+    <a href="#booking" class="floating-book"><i class="fas fa-calendar-plus"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
